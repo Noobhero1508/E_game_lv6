@@ -1401,7 +1401,7 @@ function showFinalResults() {
 // ─── Save Answer to Firebase ───
 function saveAnswer(qId, correct, timeMs, value) {
   if (!playerId) return;
-  db.ref('players/' + playerId + '/answers/q' + qId).set({
+  db.ref('players/' + playerId + '/answers/' + qId).set({
     value: value,
     correct: correct,
     timeMs: Math.round(timeMs)

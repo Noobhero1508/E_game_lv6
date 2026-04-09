@@ -828,7 +828,7 @@ function endGame() {
   document.getElementById('host-funfact').classList.add('hidden');
   document.getElementById('host-final').classList.remove('hidden');
 
-  loadAndPlayTrack('NHẠC TRAO GIẢI THƯỞNG - (128 Kbps).mp3', '=)))', true);
+  loadAndPlayTrack('GIAO HƯỞNG THANK ĐỘ - KillnTea _ OFFICIAL KARAOKE VERSION - (320 Kbps).mp3', 'Giao Hưởng Khô Gà', true);
 
   playersRef.once('value', snap => {
     const players = snap.val() || {};
